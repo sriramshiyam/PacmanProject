@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://jma1vap2ysff"]
+
+[ext_resource type="Script" uid="uid://bkwedf07s2na3" path="res://scenes/game/map.gd" id="1_sul5r"]
+[ext_resource type="Script" uid="uid://cdj7xq68i77de" path="res://scenes/game/junctions.gd" id="2_7h61r"]
+[ext_resource type="PackedScene" uid="uid://dfd01l6pqy76p" path="res://scenes/player/player.tscn" id="3_0sr1o"]
+
+[node name="Game" type="Node2D" unique_id=805622264]
+
+[node name="Map" type="Sprite2D" parent="." unique_id=1414546956]
+centered = false
+script = ExtResource("1_sul5r")
+
+[node name="Junctions" type="Node2D" parent="." unique_id=211001885 groups=["junctions"]]
+script = ExtResource("2_7h61r")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1885880651]
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=163875784]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Player" parent="." unique_id=1531851679 instance=ExtResource("3_0sr1o")]
