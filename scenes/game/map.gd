@@ -8,7 +8,8 @@ func _ready() -> void:
 	draw_image()
 
 
-func draw_image() -> void: 
+func draw_image() -> void:
+	# Draw the map in Image which is the maze path where the movement happens
 	data = get_data()
 	var img: Image = Image.create(data.mapWidth * data.tileSize,
 						data.mapHeight * data.tileSize, false, Image.FORMAT_RGBA8)

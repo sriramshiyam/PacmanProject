@@ -6,6 +6,7 @@ func _ready() -> void:
 	create_junctions()
 
 func create_junctions() -> void:
+	# Create Junctions which are the area where player and ghosts change the direction
 	var data: Dictionary = Map.data
 	
 	var junctions: Array = data.layers[0].tiles
